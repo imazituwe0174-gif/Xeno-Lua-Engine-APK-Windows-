@@ -7,6 +7,11 @@ A lightweight and powerful **Lua runtime environment** available for both **Andr
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![Price](https://img.shields.io/badge/Price-Free-success)
 
+<img width="256" height="256" alt="0x0" src="https://github.com/user-attachments/assets/c6e04511-57e1-4354-92fc-f0e369bbbf30" />
+
+<img width="1008" height="406" alt="Xeno-V1 2 0" src="https://github.com/user-attachments/assets/11e598f3-bc20-42d4-bd6a-696bbe31b91b" />
+
+
 ---
 
 ## ✨ Features
